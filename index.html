@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư Mời Họp Phụ Huynh Lớp 1/2</title>
+    <!-- Google Fonts Cute Chibi -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        chibi: ['Fredoka', 'sans-serif'],
+                    },
+                    colors: {
+                        kinder: {
+                            pink: '#FFEDF2',
+                            hotpink: '#FF6B8B',
+                            yellow: '#FFF9E6',
+                            hotyellow: '#FFC107',
+                            blue: '#E6F4FE',
+                            hotblue: '#4A90E2',
+                            text: '#5C3E35',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#FFF9E6] font-chibi text-kinder-text min-h-screen flex flex-col items-center justify-center p-4">
+
+    <!-- THƯ MỜI KHỔ DỌC CUTE CHIBI -->
+    <div class="bg-white w-full max-w-[450px] border-[6px] border-kinder-hotpink rounded-[40px] p-6 md:p-8 shadow-[0_16px_0_#FFD3DC] relative overflow-hidden flex flex-col justify-between my-4">
+        
+        <!-- Sticker trang trí Chibi dễ thương -->
+        <div class="absolute -top-4 -left-4 text-4xl text-yellow-300 animate-bounce"><i class="fa-solid fa-sun"></i></div>
+        <div class="absolute top-10 right-4 text-2xl text-pink-300"><i class="fa-solid fa-heart"></i></div>
+        <div class="absolute bottom-32 -left-2 text-3xl text-sky-300"><i class="fa-solid fa-cloud"></i></div>
+
+        <!-- Tiêu đề trường/lớp -->
+        <div class="text-center">
+            <span class="bg-amber-100 text-amber-700 text-xs font-bold px-4 py-1.5 rounded-full border-2 border-dashed border-amber-300">
+                🏫 TRƯỜNG TIỂU HỌC CHÂU VĂN LIÊM
+            </span>
+            <h1 class="text-3xl font-bold text-kinder-hotblue mt-5 tracking-wide">THƯ MỜI HỌP</h1>
+            <h2 class="text-xl font-bold text-kinder-hotpink bg-pink-50 inline-block px-6 py-1 rounded-full mt-1">LỚP 1/2</h2>
+            <div class="flex justify-center gap-2 mt-3">
+                <span class="text-xs text-yellow-500">⭐</span>
+                <span class="text-xs text-pink-500">⭐</span>
+                <span class="text-xs text-sky-500">⭐</span>
+            </div>
+        </div>
+
+        <!-- Thân thư mời -->
+        <div class="my-6 space-y-5 text-base text-justify leading-relaxed">
+            <p class="font-bold text-lg text-center bg-sky-50 py-2 rounded-2xl text-kinder-hotblue border-2 border-dashed border-sky-200">
+                💌 Kính gửi Quý phụ huynh lớp 1/2
+            </p>
+            
+            <p>
+                Để thông báo tình hình học tập học kỳ II và tổng kết năm học 2025 - 2026 của các con, <span class="font-bold text-kinder-hotpink">GVCN</span> trân trọng kính mời Ba Mẹ đến tham dự buổi họp mặt cuối năm học.
+            </p>
+
+            <!-- Hộp thông tin cuộc họp chi tiết -->
+            <div class="bg-amber-50/80 border-4 border-dashed border-amber-200 rounded-3xl p-4 space-y-3 shadow-inner">
+                <div class="flex items-center gap-3">
+                    <span class="text-2xl">⏰</span>
+                    <div>
+                        <p class="text-xs text-gray-400 font-bold uppercase">Thời gian</p>
+                        <p class="font-bold text-gray-800">08:00 — Thứ Bảy, ngày 23/05</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <span class="text-2xl">📍</span>
+                    <div>
+                        <p class="text-xs text-gray-400 font-bold uppercase">Địa điểm</p>
+                        <p class="font-bold text-gray-800">Phòng số 2 (Phòng học lớp 1/2)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ghi chú lưu ý đặc biệt -->
+            <div class="bg-rose-50 border-2 border-rose-200 rounded-2xl p-3.5 text-sm text-rose-700 shadow-sm">
+                ⚠️ <span class="font-bold">Lưu ý từ GVCN:</span> Nếu PH không tham dự được vui lòng liên hệ GVCN trong ngày thứ Sáu 22/5 để ký một số giấy tờ cần thiết. Trân trọng!
+            </div>
+        </div>
+
+        <!-- PHẦN FORM PHẢN HỒI (Gửi trực tiếp lên Google Drive của giáo viên) -->
+        <div class="border-t-4 border-dashed border-pink-100 pt-5">
+            <h3 class="text-center font-bold text-kinder-hotblue mb-4">✨ PHIẾU PHẢN HỒI ĐIỆN TỬ ✨</h3>
+            
+            <form id="google-feedback-form" class="space-y-4">
+                <!-- Tên học sinh -->
+                <div>
+                    <label class="block text-sm font-bold mb-1 ml-1 text-gray-600">Phụ huynh bé:</label>
+                    <input type="text" id="input_student_name" required placeholder="Nhập họ và tên của bé..." 
+                        class="w-full px-4 py-2.5 rounded-2xl border-3 border-gray-200 focus:border-kinder-hotblue focus:ring-0 outline-none transition text-sm font-medium">
+                </div>
+
+                <!-- Lựa chọn tham gia -->
+                <div>
+                    <label class="block text-sm font-bold mb-1.5 ml-1 text-gray-600">Xác nhận tham gia:</label>
+                    <div class="grid grid-cols-2 gap-2">
+                        <label class="border-3 border-gray-200 rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer hover:bg-slate-50 transition relative" id="card-yes">
+                            <input type="radio" name="attendance" value="Tham gia" required class="sr-only" onchange="selectOption(true)">
+                            <span class="text-xl mb-1">✅</span>
+                            <span class="text-xs font-bold text-gray-700">Sẽ tham gia</span>
+                        </label>
+                        
+                        <label class="border-3 border-gray-200 rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer hover:bg-slate-50 transition relative" id="card-no">
+                            <input type="radio" name="attendance" value="Không tham gia" required class="sr-only" onchange="selectOption(false)">
+                            <span class="text-xl mb-1">❌</span>
+                            <span class="text-xs font-bold text-gray-700">Không tham gia</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Nút gửi nhận phản hồi -->
+                <button type="submit" id="btn-submit" class="w-full bg-kinder-hotpink hover:bg-pink-600 text-white font-bold py-3 px-4 rounded-2xl shadow-md transform hover:scale-[1.02] active:scale-[0.98] transition duration-150 flex items-center justify-center gap-2 mt-2">
+                    <i class="fa-solid fa-heart animate-pulse"></i> Gửi phản hồi cho Cô giáo
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- BỘ LOGIC KẾT NỐI KHÔNG DÂY VỚI GOOGLE SHEETS -->
+    <script>
+        const GOOGLE_FORM_ID = "1FAIpQLScR8JyIZQo3B2ouaREkNnRxiIcPQTx07Um8buoFr9p0lOYrFg"; 
+        const ENTRY_STUDENT_NAME = "entry.633839049";
+        const ENTRY_ATTENDANCE   = "entry.1646815805";
+
+        function selectOption(isYes) {
+            const cardYes = document.getElementById('card-yes');
+            const cardNo = document.getElementById('card-no');
+            if (isYes) {
+                cardYes.className = "border-3 border-emerald-50 bg-emerald-50 rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer transition";
+                cardNo.className = "border-3 border-gray-200 bg-white rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer transition";
+            } else {
+                cardNo.className = "border-3 border-rose-50 bg-rose-50 rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer transition";
+                cardYes.className = "border-3 border-gray-200 bg-white rounded-2xl p-3 flex flex-col items-center justify-center cursor-pointer transition";
+            }
+        }
+
+        document.getElementById('google-feedback-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const btn = document.getElementById('btn-submit');
+            const studentName = document.getElementById('input_student_name').value;
+            const attendance = document.querySelector('input[name="attendance"]:checked').value;
+
+            btn.disabled = true;
+            btn.innerHTML = `<i class="fa-solid fa-circle-notch animate-spin"></i> Đang gửi phản hồi...`;
+
+            const submitUrl = `https://docs.google.com/forms/d/e/${GOOGLE_FORM_ID}/formResponse`;
+            
+            const formData = new FormData();
+            formData.append(ENTRY_STUDENT_NAME, studentName);
+            formData.append(ENTRY_ATTENDANCE, attendance);
+
+            fetch(submitUrl, {
+                method: 'POST',
+                mode: 'no-cors',
+                body: formData
+            }).then(() => {
+                btn.className = "w-full bg-emerald-500 text-white font-bold py-3 px-4 rounded-2xl shadow-md transition";
+                btn.innerHTML = `<i class="fa-solid fa-circle-check"></i> Đã gửi thành công!`;
+                
+                alert(`Hệ thống đã ghi nhận phản hồi của Phụ huynh bé ${studentName}. Xin cảm ơn phụ huynh!`);
+                document.getElementById('google-feedback-form').reset();
+                selectOption(null);
+            }).catch(error => {
+                console.error('Lỗi:', error);
+                alert('Đã có lỗi xảy ra khi kết nối. Phụ huynh vui lòng gửi lại lần nữa.');
+                btn.disabled = false;
+                btn.innerHTML = `<i class="fa-solid fa-heart"></i> Gửi phản hồi cho Cô giáo`;
+            });
+        });
+    </script>
+</body>
+</html>
